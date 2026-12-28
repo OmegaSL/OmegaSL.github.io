@@ -1,12 +1,16 @@
 {
-  "name": "Favour Nwevo | OmegaSL Portfolio",
+  "name": "Favour Nwevo — Full-Stack Engineer for Scalable Products",
   "short_name": "OmegaSL",
-  "description": "Full-Stack Developer portfolio — Laravel, Livewire, React.js, Tailwind CSS.",
+  "description": "Favour Nwevo (OmegaSL) — Full-Stack Engineer building scalable web apps, high-performance backends and multi-vendor platforms. Laravel, React.js, Next.js, FastAPI, MySQL, PostgreSQL.",
+  "id": "/",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "background_color": "#08090b",
+  "theme_color": "#08090b",
   "lang": "en",
+  "dir": "ltr",
   "icons": [
     {
       "src": "img/favicon-32.png",
